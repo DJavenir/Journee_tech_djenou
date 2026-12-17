@@ -1,3 +1,18 @@
+# Journées tech ISTILE
+
+## DJENOU GRACE
+
+## Lancement
+
+## Arbre descomposant
+
+## Partie D: composant à corriger (liste des erreurs corrigées)
+
+    - class: className
+    - src="/favicon.svg": import favivon from'./favicon.svg'
+    src= favicon
+    - for: htmlFor
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
