@@ -1,7 +1,5 @@
 import Une from "./Activite.jsx";
-import  Donnee_des_activites from "../data/activites";
 
-const activites = Donnee_des_activites();
 
 function Programme () {
     return (

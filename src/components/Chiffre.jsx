@@ -6,7 +6,7 @@ import  {
     Activite_Complete,
     TAux_remplissage,
 } from "../utils/Statistiques";
-import  Donnee_des_activites from "../data/activites";
+import  {Donnee_des_activites } from "../data/activites";
 
 const activites = Donnee_des_activites();
 const nb_activite = Nombre_activites(activites); 

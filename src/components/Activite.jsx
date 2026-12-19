@@ -1,8 +1,8 @@
-import  Activite_a_une from "../utils/Statistiques";
-import  Donnee_des_activites from "../data/activites";
+import  {Activite_a_Une} from "../utils/Statistiques";
+import  {Donnee_des_activites} from "../data/activites";
 
 const activites = Donnee_des_activites();
-const resuls = Activite_a_une(activites);
+const resuls = Activite_a_Une(activites);
 
 
 function Une () {
@@ -20,4 +20,4 @@ function Une () {
     );
 }
 
-export default Inscription;
+export default Une;

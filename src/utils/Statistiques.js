@@ -44,20 +44,21 @@ export function Activite_a_Une(liste) {
     });
 
     
-    const u = liste.filter(({Inscrits}) => Inscrits = max );
+    const u = liste.filter(({Inscrits}) => Inscrits === max );
     const une = u[0];
 
-    une.forEach(c =>{
-
-        if (c.Inscrits === c.Places) {
-            let places = "Complet";
+    
+    let p;
+    
+    if (une.Inscrits === une.Places) {
+            p = "Complet";
         }
         else {
-            places = "Places disponibles";
+            p = "Places disponibles";
         }
-    });
     
-    const resultats = [une, places]
+    
+    const resultats = [une, p]
     
     return resultats;
 }
