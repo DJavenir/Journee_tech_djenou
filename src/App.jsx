@@ -1,8 +1,9 @@
-import Header from "./components/header";
+import Header from "./components/Header";
 import Footer from "./components/Footer";
 import Titre from "./components/Titre";
 import Inscription from "./components/Inscription";
-import Chiffre from "./Chiffre"; 
+import Chiffre from "./components/Chiffre"; 
+import Programme from "./components/Programme";
 function App() {
   
   return (
@@ -11,6 +12,7 @@ function App() {
       <main>
         <Titre />
         <Chiffre />
+        <Programme />
         <Inscription /> 
       </main>
       <Footer />

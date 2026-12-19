@@ -8,7 +8,7 @@ function Infos () {
             <label>Une question ?</label>
             <input type="text" />
         </section>
-    );
+    ); 
 }
 
 export default Infos;
