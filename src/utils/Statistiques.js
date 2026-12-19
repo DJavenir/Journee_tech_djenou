@@ -7,7 +7,7 @@ export default function Nombre_activites(liste) {
 
 export default function Total_Places(liste) {
 
-    const total_places = liste.reducece((total,{Places}) => total + Places, 0); 
+    const total_places = liste.reduce((total,{Places}) => total + Places, 0); 
 
     return total_places;
 }
