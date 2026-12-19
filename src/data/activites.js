@@ -1,7 +1,7 @@
 
 
 
-export default function Donnee_des_activites() {
+export function Donnee_des_activites() {
     return (
         [
             {"id": 1,"Titre": "Introduction à React","Type": "Atelier", "Jour": 1, "Créneau": "8h30", "Salle": "Labo", "Places": 30, "Inscrits": 30, "realise": "oui"},
