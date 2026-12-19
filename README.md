@@ -4,7 +4,32 @@
 
 ## Lancement
 
+    npm run dev
+
 ## Arbre descomposant
+
+    - journees-tecg-djenou-grace/
+    | -node_modules/
+    | -public/
+    | -src/
+    |   | -assets/
+    |   | -components/
+    |       -Activite.jsx
+    |       -Chiffre.jsx
+    |       -Footer.jsx
+    |       -Header.jsx
+    |       -Infos.jx
+    |       -Inscription.jsx
+    |       -Programme.jsx
+    |       -Titre.jsx
+    |
+    |   | -data/
+    |   | -utils/
+    |    | -App.jsx
+    |   | -index.css
+    |   | -main.jsx
+    | - ...
+    |
 
 ## Partie D: composant à corriger (liste des erreurs corrigées)
 
@@ -29,4 +54,5 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
 # Journee_tech_djenou
